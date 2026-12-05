@@ -1,0 +1,692 @@
+{
+  "seed_split": 20240601,
+  "trials_per_family": 20,
+  "families": {
+    "logistic": {
+      "best_params": {
+        "C": 1.032326035197657
+      },
+      "trials": [
+        {
+          "params": {
+            "C": 0.5547119471592126
+          },
+          "val_auc": 0.7695061212499043,
+          "seconds": 0.1
+        },
+        {
+          "params": {
+            "C": 3.766576841599297
+          },
+          "val_auc": 0.769322391645587,
+          "seconds": 0.1
+        },
+        {
+          "params": {
+            "C": 1.032326035197657
+          },
+          "val_auc": 0.7696501801261125,
+          "seconds": 0.1
+        },
+        {
+          "params": {
+            "C": 0.530170934757683
+          },
+          "val_auc": 0.7695009503199675,
+          "seconds": 0.1
+        },
+        {
+          "params": {
+            "C": 0.131302802806586
+          },
+          "val_auc": 0.7695206644903514,
+          "seconds": 0.1
+        },
+        {
+          "params": {
+            "C": 1.6961746387290992
+          },
+          "val_auc": 0.7696273149202982,
+          "seconds": 0.1
+        },
+        {
+          "params": {
+            "C": 0.15414734761917095
+          },
+          "val_auc": 0.7694872150373229,
+          "seconds": 0.1
+        },
+        {
+          "params": {
+            "C": 28.765041432546962
+          },
+          "val_auc": 0.7688740558609097,
+          "seconds": 0.1
+        },
+        {
+          "params": {
+            "C": 65.81332043291806
+          },
+          "val_auc": 0.7684546449655664,
+          "seconds": 0.1
+        },
+        {
+          "params": {
+            "C": 0.08264328927007726
+          },
+          "val_auc": 0.7694414846256942,
+          "seconds": 0.1
+        },
+        {
+          "params": {
+            "C": 9.091283280651464
+          },
+          "val_auc": 0.7690640067403072,
+          "seconds": 0.1
+        },
+        {
+          "params": {
+            "C": 0.44103656679709874
+          },
+          "val_auc": 0.7695407018438567,
+          "seconds": 0.1
+        },
+        {
+          "params": {
+            "C": 0.6921859910208612
+          },
+          "val_auc": 0.7695523364362145,
+          "seconds": 0.1
+        },
+        {
+          "params": {
+            "C": 42.46031301768211
+          },
+          "val_auc": 0.7683319969711278,
+          "seconds": 0.1
+        },
+        {
+          "params": {
+            "C": 0.002265584636656667
+          },
+          "val_auc": 0.7646420536865337,
+          "seconds": 0.0
+        },
+        {
+          "params": {
+            "C": 0.0027267573880087295
+          },
+          "val_auc": 0.7654416087280127,
+          "seconds": 0.0
+        },
+        {
+          "params": {
+            "C": 0.0012620948285169307
+          },
+          "val_auc": 0.7617965878972446,
+          "seconds": 0.0
+        },
+        {
+          "params": {
+            "C": 14.557916623227781
+          },
+          "val_auc": 0.7693592345213868,
+          "seconds": 0.1
+        },
+        {
+          "params": {
+            "C": 7.77649245107839
+          },
+          "val_auc": 0.7691393084075119,
+          "seconds": 0.1
+        },
+        {
+          "params": {
+            "C": 22.390342721683716
+          },
+          "val_auc": 0.7687745962554063,
+          "seconds": 0.1
+        }
+      ]
+    },
+    "boosting": {
+      "best_params": {
+        "learning_rate": 0.047215891250068524,
+        "max_leaf_nodes": 13,
+        "min_samples_leaf": 189,
+        "l2_regularization": 6.284695113453552
+      },
+      "trials": [
+        {
+          "params": {
+            "learning_rate": 0.08840661465267692,
+            "max_leaf_nodes": 61,
+            "min_samples_leaf": 87,
+            "l2_regularization": 2.7026043440193117
+          },
+          "val_auc": 0.7771943245165746,
+          "seconds": 1.2
+        },
+        {
+          "params": {
+            "learning_rate": 0.1983697106602129,
+            "max_leaf_nodes": 27,
+            "min_samples_leaf": 41,
+            "l2_regularization": 0.03447679044520656
+          },
+          "val_auc": 0.7763578458035157,
+          "seconds": 0.5
+        },
+        {
+          "params": {
+            "learning_rate": 0.04476698494897336,
+            "max_leaf_nodes": 32,
+            "min_samples_leaf": 108,
+            "l2_regularization": 0.012320410503562711
+          },
+          "val_auc": 0.7806241861845034,
+          "seconds": 1.4
+        },
+        {
+          "params": {
+            "learning_rate": 0.07291346963302432,
+            "max_leaf_nodes": 47,
+            "min_samples_leaf": 107,
+            "l2_regularization": 0.083158891098993
+          },
+          "val_auc": 0.7780840476488267,
+          "seconds": 1.3
+        },
+        {
+          "params": {
+            "learning_rate": 0.05794030286959927,
+            "max_leaf_nodes": 33,
+            "min_samples_leaf": 97,
+            "l2_regularization": 0.022365810539197558
+          },
+          "val_auc": 0.7805021845563067,
+          "seconds": 0.9
+        },
+        {
+          "params": {
+            "learning_rate": 0.11570157443449133,
+            "max_leaf_nodes": 24,
+            "min_samples_leaf": 99,
+            "l2_regularization": 3.020289640158666
+          },
+          "val_auc": 0.7809409864389131,
+          "seconds": 0.6
+        },
+        {
+          "params": {
+            "learning_rate": 0.2831225582845948,
+            "max_leaf_nodes": 32,
+            "min_samples_leaf": 197,
+            "l2_regularization": 0.07013219779945795
+          },
+          "val_auc": 0.775639894500102,
+          "seconds": 0.5
+        },
+        {
+          "params": {
+            "learning_rate": 0.16557834497855092,
+            "max_leaf_nodes": 22,
+            "min_samples_leaf": 187,
+            "l2_regularization": 0.3628140404024382
+          },
+          "val_auc": 0.7778763216977714,
+          "seconds": 0.6
+        },
+        {
+          "params": {
+            "learning_rate": 0.029486725303280788,
+            "max_leaf_nodes": 40,
+            "min_samples_leaf": 51,
+            "l2_regularization": 0.0026523475351677285
+          },
+          "val_auc": 0.7803818796394957,
+          "seconds": 1.6
+        },
+        {
+          "params": {
+            "learning_rate": 0.07211528250185847,
+            "max_leaf_nodes": 19,
+            "min_samples_leaf": 134,
+            "l2_regularization": 0.06677306766018312
+          },
+          "val_auc": 0.7817927355544416,
+          "seconds": 0.5
+        },
+        {
+          "params": {
+            "learning_rate": 0.09323096817922781,
+            "max_leaf_nodes": 8,
+            "min_samples_leaf": 184,
+            "l2_regularization": 0.29548945587266856
+          },
+          "val_auc": 0.7823814136094351,
+          "seconds": 0.5
+        },
+        {
+          "params": {
+            "learning_rate": 0.10493259782576467,
+            "max_leaf_nodes": 60,
+            "min_samples_leaf": 37,
+            "l2_regularization": 5.9565160187105715
+          },
+          "val_auc": 0.7786325702010296,
+          "seconds": 1.0
+        },
+        {
+          "params": {
+            "learning_rate": 0.1267397627126991,
+            "max_leaf_nodes": 39,
+            "min_samples_leaf": 140,
+            "l2_regularization": 4.068125410377032
+          },
+          "val_auc": 0.7793946360004668,
+          "seconds": 0.5
+        },
+        {
+          "params": {
+            "learning_rate": 0.026169338686359598,
+            "max_leaf_nodes": 43,
+            "min_samples_leaf": 122,
+            "l2_regularization": 0.4814503186400563
+          },
+          "val_auc": 0.7792497691664558,
+          "seconds": 1.4
+        },
+        {
+          "params": {
+            "learning_rate": 0.03535567123243813,
+            "max_leaf_nodes": 35,
+            "min_samples_leaf": 148,
+            "l2_regularization": 0.01826894228153231
+          },
+          "val_auc": 0.781368880891184,
+          "seconds": 1.1
+        },
+        {
+          "params": {
+            "learning_rate": 0.053553400696541555,
+            "max_leaf_nodes": 50,
+            "min_samples_leaf": 104,
+            "l2_regularization": 0.34442624095550234
+          },
+          "val_auc": 0.7794697760761109,
+          "seconds": 1.0
+        },
+        {
+          "params": {
+            "learning_rate": 0.2684366735146547,
+            "max_leaf_nodes": 55,
+            "min_samples_leaf": 147,
+            "l2_regularization": 0.34692491808253495
+          },
+          "val_auc": 0.7634646975765467,
+          "seconds": 0.4
+        },
+        {
+          "params": {
+            "learning_rate": 0.29620549933796825,
+            "max_leaf_nodes": 60,
+            "min_samples_leaf": 98,
+            "l2_regularization": 0.07332348382056167
+          },
+          "val_auc": 0.7625068636015333,
+          "seconds": 0.4
+        },
+        {
+          "params": {
+            "learning_rate": 0.038770088994528835,
+            "max_leaf_nodes": 31,
+            "min_samples_leaf": 161,
+            "l2_regularization": 0.5000452302280257
+          },
+          "val_auc": 0.7807912718580864,
+          "seconds": 0.9
+        },
+        {
+          "params": {
+            "learning_rate": 0.047215891250068524,
+            "max_leaf_nodes": 13,
+            "min_samples_leaf": 189,
+            "l2_regularization": 6.284695113453552
+          },
+          "val_auc": 0.7825122219776803,
+          "seconds": 0.7
+        }
+      ]
+    },
+    "mlp": {
+      "best_params": {
+        "hidden": 128,
+        "layers": 3,
+        "dropout": 0.3,
+        "emb_dim": 2,
+        "lr": 0.0004274218324036844,
+        "weight_decay": 2.849988343697157e-05
+      },
+      "trials": [
+        {
+          "params": {
+            "hidden": 32,
+            "layers": 2,
+            "dropout": 0.0,
+            "emb_dim": 4,
+            "lr": 0.001766555936564321,
+            "weight_decay": 3.447679044520657e-05
+          },
+          "val_auc": 0.7771823667410958,
+          "seconds": 3.4
+        },
+        {
+          "params": {
+            "hidden": 256,
+            "layers": 3,
+            "dropout": 0.0,
+            "emb_dim": 2,
+            "lr": 0.00035100442309980555,
+            "weight_decay": 8.140675984583298e-05
+          },
+          "val_auc": 0.7769936277984023,
+          "seconds": 2.3
+        },
+        {
+          "params": {
+            "hidden": 256,
+            "layers": 3,
+            "dropout": 0.0,
+            "emb_dim": 4,
+            "lr": 0.007098936257405904,
+            "weight_decay": 1.92373050965465e-06
+          },
+          "val_auc": 0.7749270333308448,
+          "seconds": 1.4
+        },
+        {
+          "params": {
+            "hidden": 64,
+            "layers": 1,
+            "dropout": 0.3,
+            "emb_dim": 2,
+            "lr": 0.0046263628414755864,
+            "weight_decay": 0.0012960656597279737
+          },
+          "val_auc": 0.7786251369892454,
+          "seconds": 0.8
+        },
+        {
+          "params": {
+            "hidden": 256,
+            "layers": 1,
+            "dropout": 0.2,
+            "emb_dim": 2,
+            "lr": 0.003997804053153616,
+            "weight_decay": 0.00012075633351351945
+          },
+          "val_auc": 0.7785512088503052,
+          "seconds": 1.1
+        },
+        {
+          "params": {
+            "hidden": 256,
+            "layers": 3,
+            "dropout": 0.0,
+            "emb_dim": 4,
+            "lr": 0.00019351140885595286,
+            "weight_decay": 0.0060072494759062
+          },
+          "val_auc": 0.7781716302746313,
+          "seconds": 2.0
+        },
+        {
+          "params": {
+            "hidden": 256,
+            "layers": 3,
+            "dropout": 0.4,
+            "emb_dim": 8,
+            "lr": 0.003535634629148813,
+            "weight_decay": 6.677306766018317e-05
+          },
+          "val_auc": 0.776495764200424,
+          "seconds": 2.8
+        },
+        {
+          "params": {
+            "hidden": 128,
+            "layers": 1,
+            "dropout": 0.0,
+            "emb_dim": 2,
+            "lr": 0.0017189806743319388,
+            "weight_decay": 0.0002807908107885729
+          },
+          "val_auc": 0.7784494869629545,
+          "seconds": 0.8
+        },
+        {
+          "params": {
+            "hidden": 32,
+            "layers": 2,
+            "dropout": 0.4,
+            "emb_dim": 4,
+            "lr": 0.0007941453180482801,
+            "weight_decay": 0.00028330473395339324
+          },
+          "val_auc": 0.7796341146931651,
+          "seconds": 2.3
+        },
+        {
+          "params": {
+            "hidden": 64,
+            "layers": 2,
+            "dropout": 0.1,
+            "emb_dim": 4,
+            "lr": 0.0021554275565447527,
+            "weight_decay": 0.0004814503186400563
+          },
+          "val_auc": 0.7785014386496634,
+          "seconds": 1.1
+        },
+        {
+          "params": {
+            "hidden": 128,
+            "layers": 3,
+            "dropout": 0.3,
+            "emb_dim": 2,
+            "lr": 0.0004274218324036844,
+            "weight_decay": 2.849988343697157e-05
+          },
+          "val_auc": 0.7807457838337986,
+          "seconds": 4.3
+        },
+        {
+          "params": {
+            "hidden": 64,
+            "layers": 3,
+            "dropout": 0.4,
+            "emb_dim": 2,
+            "lr": 0.008277487569782088,
+            "weight_decay": 0.0004084710370903228
+          },
+          "val_auc": 0.7792625348997374,
+          "seconds": 1.2
+        },
+        {
+          "params": {
+            "hidden": 32,
+            "layers": 1,
+            "dropout": 0.4,
+            "emb_dim": 2,
+            "lr": 0.00032105778495503974,
+            "weight_decay": 7.332348382056165e-05
+          },
+          "val_auc": 0.775806333807443,
+          "seconds": 3.2
+        },
+        {
+          "params": {
+            "hidden": 256,
+            "layers": 3,
+            "dropout": 0.0,
+            "emb_dim": 4,
+            "lr": 0.0036032215317318744,
+            "weight_decay": 0.0062846951134535554
+          },
+          "val_auc": 0.7761518973596262,
+          "seconds": 1.4
+        },
+        {
+          "params": {
+            "hidden": 256,
+            "layers": 2,
+            "dropout": 0.0,
+            "emb_dim": 4,
+            "lr": 0.004741216804249708,
+            "weight_decay": 2.4232243900608937e-06
+          },
+          "val_auc": 0.7765849627418339,
+          "seconds": 1.0
+        },
+        {
+          "params": {
+            "hidden": 64,
+            "layers": 3,
+            "dropout": 0.2,
+            "emb_dim": 4,
+            "lr": 0.0001292496534754822,
+            "weight_decay": 6.377300155643867e-05
+          },
+          "val_auc": 0.7789684382595813,
+          "seconds": 5.1
+        },
+        {
+          "params": {
+            "hidden": 256,
+            "layers": 1,
+            "dropout": 0.2,
+            "emb_dim": 8,
+            "lr": 0.009102767654359169,
+            "weight_decay": 2.740172199576371e-05
+          },
+          "val_auc": 0.7763545331765248,
+          "seconds": 0.9
+        },
+        {
+          "params": {
+            "hidden": 256,
+            "layers": 3,
+            "dropout": 0.1,
+            "emb_dim": 8,
+            "lr": 0.005767024262051204,
+            "weight_decay": 0.004709142857084839
+          },
+          "val_auc": 0.7760426614647111,
+          "seconds": 2.6
+        },
+        {
+          "params": {
+            "hidden": 256,
+            "layers": 3,
+            "dropout": 0.3,
+            "emb_dim": 2,
+            "lr": 0.0003394524768362832,
+            "weight_decay": 0.0001238774377294076
+          },
+          "val_auc": 0.7787396246098776,
+          "seconds": 4.7
+        },
+        {
+          "params": {
+            "hidden": 64,
+            "layers": 3,
+            "dropout": 0.1,
+            "emb_dim": 2,
+            "lr": 0.007220917699605243,
+            "weight_decay": 1.8805107040212967e-05
+          },
+          "val_auc": 0.7782921775787831,
+          "seconds": 1.0
+        }
+      ],
+      "seed_runs": [
+        {
+          "seed": 0,
+          "val_auc": 0.7807457838337986
+        },
+        {
+          "seed": 1,
+          "val_auc": 0.7779102559254817
+        },
+        {
+          "seed": 2,
+          "val_auc": 0.7782311767646849
+        },
+        {
+          "seed": 3,
+          "val_auc": 0.7782383675891282
+        },
+        {
+          "seed": 4,
+          "val_auc": 0.7822296791341019
+        }
+      ],
+      "served_seed": 4,
+      "val_auc_mean": 0.7794710526494392,
+      "val_auc_sd": 0.0017162663403613302
+    }
+  },
+  "validation_metrics": {
+    "logistic": {
+      "raw": {
+        "roc_auc": 0.7696501801261125,
+        "pr_auc": 0.5359621521282149,
+        "ks": 0.41603961061604844,
+        "brier": 0.13704814016819,
+        "ece": 0.01011743375013015
+      },
+      "calibrated": {
+        "roc_auc": 0.7696501801261125,
+        "pr_auc": 0.5359621521282149,
+        "ks": 0.41603961061604844,
+        "brier": 0.13701175153255463,
+        "ece": 0.00943458019622912
+      }
+    },
+    "boosting": {
+      "raw": {
+        "roc_auc": 0.7825122219776803,
+        "pr_auc": 0.5520318871140623,
+        "ks": 0.42554313347365946,
+        "brier": 0.13547503838385697,
+        "ece": 0.009045078768732307
+      },
+      "calibrated": {
+        "roc_auc": 0.7825122219776803,
+        "pr_auc": 0.5520318871140623,
+        "ks": 0.42554313347365946,
+        "brier": 0.13543602086034875,
+        "ece": 0.009190714517013754
+      }
+    },
+    "mlp": {
+      "raw": {
+        "roc_auc": 0.7822296791341019,
+        "pr_auc": 0.5376470627436966,
+        "ks": 0.4269106828503846,
+        "brier": 0.13621632754802704,
+        "ece": 0.012432985434185258
+      },
+      "calibrated": {
+        "roc_auc": 0.7822296791341019,
+        "pr_auc": 0.5376470627436966,
+        "ks": 0.4269106828503846,
+        "brier": 0.13612911105155945,
+        "ece": 0.010933763481988627
+      }
+    }
+  },
+  "calibrators": {},
+  "seconds_total": 82
+}

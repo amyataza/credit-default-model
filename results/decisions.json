@@ -1,0 +1,154 @@
+{
+  "base_ratio": 10,
+  "review_share": 0.1,
+  "labelled": "hypothetical costs; thresholds chosen on validation",
+  "families": {
+    "logistic": {
+      "threshold": 0.09571665956785803,
+      "refer_low": 0.08921356499195099,
+      "refer_high": 0.10260207951068878,
+      "val_cost_at_threshold": 0.7114967462039046,
+      "val_cost_at_0.5": 1.4742199232437845,
+      "sensitivity": [
+        {
+          "ratio": 3,
+          "threshold": 0.24966108877407872,
+          "flagged_share": 0.2631403303854497,
+          "cost": 0.410979476055398,
+          "cost_flag_nobody": 0.6637744034707158,
+          "cost_flag_everybody": 0.7787418655097613
+        },
+        {
+          "ratio": 5,
+          "threshold": 0.1758750980360466,
+          "flagged_share": 0.395961955614884,
+          "cost": 0.5621558484899049,
+          "cost_flag_nobody": 1.1062906724511932,
+          "cost_flag_everybody": 0.7787418655097613
+        },
+        {
+          "ratio": 10,
+          "threshold": 0.09571665956785803,
+          "flagged_share": 0.7693976305689971,
+          "cost": 0.7114967462039046,
+          "cost_flag_nobody": 2.2125813449023863,
+          "cost_flag_everybody": 0.7787418655097613
+        },
+        {
+          "ratio": 15,
+          "threshold": 0.0673306817025469,
+          "flagged_share": 0.9447688970465543,
+          "cost": 0.7715668279659603,
+          "cost_flag_nobody": 3.3188720173535793,
+          "cost_flag_everybody": 0.7787418655097613
+        },
+        {
+          "ratio": 20,
+          "threshold": 0.036196311576324594,
+          "flagged_share": 0.9948272985149341,
+          "cost": 0.7735691640246954,
+          "cost_flag_nobody": 4.425162689804773,
+          "cost_flag_everybody": 0.7787418655097613
+        }
+      ]
+    },
+    "boosting": {
+      "threshold": 0.08654857327725551,
+      "refer_low": 0.07539206205619825,
+      "refer_high": 0.0984565674208047,
+      "val_cost_at_threshold": 0.6717837477056566,
+      "val_cost_at_0.5": 1.4211580176873018,
+      "sensitivity": [
+        {
+          "ratio": 3,
+          "threshold": 0.24979935079885732,
+          "flagged_share": 0.2681461705322877,
+          "cost": 0.40730852661438344,
+          "cost_flag_nobody": 0.6637744034707158,
+          "cost_flag_everybody": 0.7787418655097613
+        },
+        {
+          "ratio": 5,
+          "threshold": 0.1577439455302709,
+          "flagged_share": 0.48623393959619554,
+          "cost": 0.5473051893876189,
+          "cost_flag_nobody": 1.1062906724511932,
+          "cost_flag_everybody": 0.7787418655097613
+        },
+        {
+          "ratio": 10,
+          "threshold": 0.08654857327725551,
+          "flagged_share": 0.7443684298348072,
+          "cost": 0.6717837477056566,
+          "cost_flag_nobody": 2.2125813449023863,
+          "cost_flag_everybody": 0.7787418655097613
+        },
+        {
+          "ratio": 15,
+          "threshold": 0.06751087935717154,
+          "flagged_share": 0.8344735524778909,
+          "cost": 0.7146671116302353,
+          "cost_flag_nobody": 3.3188720173535793,
+          "cost_flag_everybody": 0.7787418655097613
+        },
+        {
+          "ratio": 20,
+          "threshold": 0.04930736377122503,
+          "flagged_share": 0.9222426163857834,
+          "cost": 0.7430335391289838,
+          "cost_flag_nobody": 4.425162689804773,
+          "cost_flag_everybody": 0.7787418655097613
+        }
+      ]
+    },
+    "mlp": {
+      "threshold": 0.07146467895884263,
+      "refer_low": 0.05957132205367088,
+      "refer_high": 0.08491897583007812,
+      "val_cost_at_threshold": 0.6874687134990822,
+      "val_cost_at_0.5": 1.4244952444518606,
+      "sensitivity": [
+        {
+          "ratio": 3,
+          "threshold": 0.24015492671414423,
+          "flagged_share": 0.2933422326047055,
+          "cost": 0.40380443851159686,
+          "cost_flag_nobody": 0.6637744034707158,
+          "cost_flag_everybody": 0.7787418655097613
+        },
+        {
+          "ratio": 5,
+          "threshold": 0.15408159008151606,
+          "flagged_share": 0.48873685966961455,
+          "cost": 0.5397964291673619,
+          "cost_flag_nobody": 1.1062906724511932,
+          "cost_flag_everybody": 0.7787418655097613
+        },
+        {
+          "ratio": 10,
+          "threshold": 0.07146467895884263,
+          "flagged_share": 0.8169531119639579,
+          "cost": 0.6874687134990822,
+          "cost_flag_nobody": 2.2125813449023863,
+          "cost_flag_everybody": 0.7787418655097613
+        },
+        {
+          "ratio": 15,
+          "threshold": 0.05856355299290858,
+          "flagged_share": 0.8721842149174036,
+          "cost": 0.7150008343066911,
+          "cost_flag_nobody": 3.3188720173535793,
+          "cost_flag_everybody": 0.7787418655097613
+        },
+        {
+          "ratio": 20,
+          "threshold": 0.04776530614808986,
+          "flagged_share": 0.9197396963123644,
+          "cost": 0.7335224428499917,
+          "cost_flag_nobody": 4.425162689804773,
+          "cost_flag_everybody": 0.7787418655097613
+        }
+      ]
+    }
+  }
+}

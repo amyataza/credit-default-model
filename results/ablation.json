@@ -1,0 +1,12 @@
+{
+  "logistic": {
+    "val_auc_without": 0.7696501801261125,
+    "val_auc_with_sex_marriage": 0.7713213600450646,
+    "difference": 0.0016711799189520482
+  },
+  "boosting": {
+    "val_auc_without": 0.7825122219776803,
+    "val_auc_with_sex_marriage": 0.7834983344757857,
+    "difference": 0.0009861124981053182
+  }
+}
