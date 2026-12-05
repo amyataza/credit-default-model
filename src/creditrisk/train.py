@@ -15,23 +15,13 @@ from sklearn.metrics import roc_auc_score
 
 from . import models as M
 from .data import ROOT, TARGET
+from .calibration import apply_platt, platt
 from .features import FeatureBuilder
 from .metrics import score_all
 from .split import SEED, get_split
 
 SEEDS = [0, 1, 2, 3, 4]
 TUNE_SEED = 0
-
-
-def platt(val_scores: np.ndarray, y_val: np.ndarray) -> LogisticRegression:
-    """Two-parameter calibration fitted on the validation scores: p = sigmoid(a * logit(score) + b)."""
-    z = np.log(np.clip(val_scores, 1e-6, 1 - 1e-6) / (1 - np.clip(val_scores, 1e-6, 1 - 1e-6)))[:, None]
-    return LogisticRegression(C=1e6, max_iter=1000).fit(z, y_val)
-
-
-def apply_platt(cal: LogisticRegression, scores: np.ndarray) -> np.ndarray:
-    s = np.clip(scores, 1e-6, 1 - 1e-6)
-    return cal.predict_proba(np.log(s / (1 - s))[:, None])[:, 1]
 
 
 def main() -> None:

@@ -5,7 +5,7 @@ import torch
 
 from . import models as M
 from .data import ROOT
-from .train import apply_platt
+from .calibration import apply_platt
 
 MODELS = ROOT / "models"
 

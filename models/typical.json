@@ -1,0 +1,23 @@
+{
+  "PAY_1": 0.0,
+  "PAY_2": 0.0,
+  "PAY_3": 0.0,
+  "PAY_4": 0.0,
+  "PAY_5": 0.0,
+  "PAY_6": 0.0,
+  "BILL_AMT1": 22285.0,
+  "BILL_AMT2": 21057.0,
+  "BILL_AMT3": 20025.0,
+  "BILL_AMT4": 18983.0,
+  "BILL_AMT5": 18067.0,
+  "BILL_AMT6": 17021.0,
+  "PAY_AMT1": 2100.0,
+  "PAY_AMT2": 2012.0,
+  "PAY_AMT3": 1823.0,
+  "PAY_AMT4": 1500.0,
+  "PAY_AMT5": 1500.0,
+  "PAY_AMT6": 1500.0,
+  "LIMIT_BAL": 140000.0,
+  "AGE": 34.0,
+  "EDUCATION": 2.0
+}

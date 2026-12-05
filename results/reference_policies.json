@@ -1,0 +1,36 @@
+{
+  "ratio": 10,
+  "labelled": "hypothetical cost ratio; validation set",
+  "policies": {
+    "flag nobody": {
+      "flagged_share": 0.0,
+      "missed_defaults": 1326,
+      "good_customers_flagged": 0,
+      "cost_per_account": 2.2125813449023863
+    },
+    "flag everybody": {
+      "flagged_share": 1.0,
+      "missed_defaults": 0,
+      "good_customers_flagged": 4667,
+      "cost_per_account": 0.7787418655097614
+    },
+    "rule: flag if last payment is 1+ months late": {
+      "flagged_share": 0.23477390288670116,
+      "missed_defaults": 639,
+      "good_customers_flagged": 720,
+      "cost_per_account": 1.1863841148006007
+    },
+    "rule: flag if any of last 6 months is late": {
+      "flagged_share": 0.34740530619055565,
+      "missed_defaults": 455,
+      "good_customers_flagged": 1211,
+      "cost_per_account": 0.9612881695311196
+    },
+    "model at cost-optimal threshold": {
+      "flagged_share": 0.7443684298348072,
+      "missed_defaults": 81,
+      "good_customers_flagged": 3216,
+      "cost_per_account": 0.6717837477056566
+    }
+  }
+}

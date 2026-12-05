@@ -1,0 +1,113 @@
+{
+  "labelled": "the shifted batches are synthetic",
+  "scenarios": {
+    "clean validation rows": {
+      "worst": [
+        {
+          "input": "PAY_AMT2",
+          "psi": 0.0033699891590220415,
+          "status": "stable"
+        },
+        {
+          "input": "LIMIT_BAL",
+          "psi": 0.002985124816856509,
+          "status": "stable"
+        },
+        {
+          "input": "model score",
+          "psi": 0.002719498311701693,
+          "status": "stable"
+        },
+        {
+          "input": "AGE",
+          "psi": 0.0026737701729832816,
+          "status": "stable"
+        },
+        {
+          "input": "PAY_AMT3",
+          "psi": 0.0025380966328360376,
+          "status": "stable"
+        },
+        {
+          "input": "PAY_AMT5",
+          "psi": 0.0023734530276372607,
+          "status": "stable"
+        }
+      ],
+      "n_inputs_significant": 0,
+      "score_psi": 0.002719498311701693
+    },
+    "synthetic mild shift (30% of accounts, +1 month late, 20% lower limit)": {
+      "worst": [
+        {
+          "input": "PAY_1",
+          "psi": 0.12693411809536706,
+          "status": "moderate shift"
+        },
+        {
+          "input": "model score",
+          "psi": 0.04964843039329694,
+          "status": "stable"
+        },
+        {
+          "input": "LIMIT_BAL",
+          "psi": 0.034096273839645905,
+          "status": "stable"
+        },
+        {
+          "input": "PAY_2",
+          "psi": 0.02856970284571189,
+          "status": "stable"
+        },
+        {
+          "input": "PAY_3",
+          "psi": 0.02422163267473813,
+          "status": "stable"
+        },
+        {
+          "input": "PAY_AMT2",
+          "psi": 0.0033699891590220415,
+          "status": "stable"
+        }
+      ],
+      "n_inputs_significant": 0,
+      "score_psi": 0.04964843039329694
+    },
+    "synthetic severe shift (70% of accounts, +2 months late, 40% lower limit)": {
+      "worst": [
+        {
+          "input": "PAY_1",
+          "psi": 1.2281639972853815,
+          "status": "significant shift"
+        },
+        {
+          "input": "model score",
+          "psi": 0.8509315976069499,
+          "status": "significant shift"
+        },
+        {
+          "input": "PAY_2",
+          "psi": 0.8180353251750185,
+          "status": "significant shift"
+        },
+        {
+          "input": "PAY_3",
+          "psi": 0.8167531407988491,
+          "status": "significant shift"
+        },
+        {
+          "input": "LIMIT_BAL",
+          "psi": 0.3337475691250897,
+          "status": "significant shift"
+        },
+        {
+          "input": "PAY_AMT2",
+          "psi": 0.0033699891590220415,
+          "status": "stable"
+        }
+      ],
+      "n_inputs_significant": 4,
+      "score_psi": 0.8509315976069499
+    }
+  }
+}

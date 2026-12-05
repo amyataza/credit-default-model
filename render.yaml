@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: credit-default-model
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
