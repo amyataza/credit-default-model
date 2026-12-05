@@ -6,7 +6,7 @@ Give it six months of an account's repayment history and it returns a calibrated
 
 > **A method demonstration, not a lending tool.** The data is 2005 Taiwan, one card issuer. The costs behind the bands are hypothetical. Do not enter real customer data.
 
-**Live demo:** not deployed yet. Run it locally in one command (see [Run it](#run-it)). Three starter inputs are built into the form:
+**Live demo:** https://credit-default-model-2ltq.onrender.com/ (a free server, so the first load after a quiet spell can take about a minute). Or run it locally (see [Run it](#run-it)). Three starter inputs are built into the form:
 1. *A clear lower-risk account.* Scores about 2.6%.
 2. *A borderline account.* Scores about 8.7% and is sent to a person.
 3. *An invalid input (age 5, repayment status 99).* The service rejects it and names the fields.
@@ -81,7 +81,7 @@ Costs are **hypothetical**: a missed default costs 10 times a wrongly flagged go
 
 - **Group audit (test set):** predicted and observed default rates are close in every group of 100 or more accounts (largest gap 0.020). Flag rates differ by age and education, as do the observed default rates. The audit reports this; it does not claim to fix it. Groups under 100 accounts are marked as too small to read.
 - **Drift check (synthetic):** a mild made-up shift moves one input to "moderate" (repayment status, PSI 0.127) while the score PSI stays stable at 0.05. A severe made-up shift gives score PSI 0.85 and a significant shift in four inputs. Input drift shows before score drift, which is why both are watched.
-- **Serving:** the service needs no PyTorch (the network runs through ONNX; ONNX and PyTorch outputs agree to within 2×10⁻⁷). Peak memory was 217 MB over 40 requests on my machine, about 87 ms per score including the reasons, against a 512 MB free tier. A clean environment with only the serving requirements gave identical scores. I could not build the Docker image here (Docker would not start), so the first build is untested.
+- **Serving:** the service needs no PyTorch (the network runs through ONNX; ONNX and PyTorch outputs agree to within 2×10⁻⁷). Peak memory was 217 MB over 40 requests on my machine, about 87 ms per score including the reasons, against a 512 MB free tier. A clean environment with only the serving requirements gave identical scores. The Docker image could not be built on my machine (Docker would not start); it was built by Render on deploy, and the live service returns the same scores as my local run for all four starter inputs.
 
 ## ROI: what this would be worth
 
@@ -128,7 +128,6 @@ The calculator (`python scripts/roi.py`) uses two measured inputs, the model's a
 - **The PyTorch seed was picked on validation.** The five-seed test results are in [`results/test_results.json`](results/test_results.json) so the chosen seed is not the only number shown.
 - **Reason codes are indicative.** They come from replacing a group of inputs with typical values. They are not an adverse-action notice.
 - **No mitigation for group gaps.** The audit reports them; it does not claim fairness.
-- **Docker image untested.** Everything it contains was run in a clean environment; the image itself was not built here.
 
 ## Run it
 
